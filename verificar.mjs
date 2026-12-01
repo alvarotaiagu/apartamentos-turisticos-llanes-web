@@ -224,11 +224,19 @@ if (toca(3)) {
     t.querySelector('.galeria__indice a[data-estancia="bano"]').click();
     await new Promise((r) => setTimeout(r, 400));
     const tras = t.querySelector('.galeria__indice a[aria-current="true"]').dataset.estancia;
+    // el huésped mueve la tira él mismo (rueda): vuelve a mandar lo que se ve
+    tira.dispatchEvent(new WheelEvent('wheel', { bubbles: true }));
     tira.scrollLeft = 0; tira.dispatchEvent(new Event('scroll'));
     await new Promise((r) => setTimeout(r, 200));
-    return { antes, tras, vuelta: t.querySelector('.galeria__indice a[aria-current="true"]').dataset.estancia, tab: tira.getAttribute('tabindex'), desborda: tira.scrollWidth > tira.clientWidth };
+    const vuelta = t.querySelector('.galeria__indice a[aria-current="true"]').dataset.estancia;
+    // Álvaro, 2026-12-01: «al darle a Cocina se va Baño» (la tira llega al final y la regla «al final, la última» mandaba)
+    const e = document.querySelector('[data-galeria="estudio"]');
+    e.querySelector('.galeria__indice a[data-estancia="cocina"]').click();
+    await new Promise((r) => setTimeout(r, 1200));
+    const cocina = e.querySelector('.galeria__indice a[aria-current="true"]').dataset.estancia;
+    return { antes, tras, vuelta, cocina, tab: tira.getAttribute('tabindex'), desborda: tira.scrollWidth > tira.clientWidth };
   });
-  comprobar(g.antes === 'terraza' && g.tras === 'bano' && g.vuelta === 'terraza' && (g.desborda ? g.tab === '0' : g.tab === null), 'galería: el índice marca la estancia que se ve y salta a la pedida; la tira es focusable solo si desborda', g);
+  comprobar(g.antes === 'terraza' && g.tras === 'bano' && g.vuelta === 'terraza' && g.cocina === 'cocina' && (g.desborda ? g.tab === '0' : g.tab === null), 'galería: el índice marca la estancia que se ve y salta a la pedida (Cocina marca Cocina aunque la tira llegue al final); la tira es focusable solo si desborda', g);
   // el visor: CADA foto de las galerías abre la suya (por nombre)
   const botones = await page.$$('.galeria__foto');
   let malVisor = [];

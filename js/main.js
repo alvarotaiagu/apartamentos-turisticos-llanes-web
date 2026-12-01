@@ -159,6 +159,13 @@
   function marcarEstancia(G) {
     const r0 = G.tira.getBoundingClientRect();
     let id = null, mejor = -1;
+    // la pulsada en el índice manda hasta que el huésped mueva la tira él mismo (rueda, dedo, barra, teclado: ver abajo).
+    // Si no, al llevarla con scroll suave la regla «al final, la última» (cocina y baño caben juntos) marcaba Baño al
+    // pulsar Cocina, y durante el viaje marcaba La pieza (cada estancia es un grupo de varias fotos).
+    if (G.fijada) {
+      G.idx.forEach((a) => a.setAttribute('aria-current', String(a.dataset.estancia === G.fijada)));
+      return;
+    }
     const fin = G.tira.scrollLeft >= G.tira.scrollWidth - G.tira.clientWidth - 2;
     if (fin && G.tira.scrollLeft > 2) id = G.grupos[G.grupos.length - 1].dataset.estancia;   // al final, la última
     else for (const gr of G.grupos) {
@@ -176,10 +183,13 @@
   galerias.forEach((G) => {
     let pend = 0;
     G.tira.addEventListener('scroll', () => { if (!pend) pend = requestAnimationFrame(() => { pend = 0; marcarEstancia(G); }); }, { passive: true });
+    // si el huésped mueve la tira él mismo, vuelve a mandar lo que se ve
+    ['wheel', 'pointerdown', 'touchstart', 'keydown'].forEach((t) => G.tira.addEventListener(t, () => { G.fijada = null; }, { passive: true }));
     G.idx.forEach((a) => a.addEventListener('click', (e) => {
       e.preventDefault();
       const gr = $('#' + a.getAttribute('href').slice(1));
       if (!gr) return;
+      G.fijada = gr.dataset.estancia;
       G.tira.scrollTo({ left: gr.offsetLeft - G.tira.offsetLeft, behavior: quieto ? 'auto' : 'smooth' });
       G.idx.forEach((x) => x.setAttribute('aria-current', String(x === a)));
     }));

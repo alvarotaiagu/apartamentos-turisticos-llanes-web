@@ -72,12 +72,14 @@ const TR = 0.9;   // grueso de la línea en la portada (en unidades del logo: a 
 const pX = (x) => (x - VB[0]) / VB[2], pY = (y) => (y - VB[1]) / VB[3];
 const PUERTA_CAJA = { left: pX(-R.puerta + TR / 2), top: pY(ARR - R.puerta + TR / 2), width: (2 * R.puerta - TR) / VB[2], height: (BASE - (ARR - R.puerta) - TR / 2) / VB[3] };
 const ORIGEN = `${pct(0.5)} ${pct(pY(ARR))}`;
-const capa = (cls, cuerpo, extra = '') => `<svg class="arte__capa ${cls}" viewBox="${VBs}" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false"${extra}>${cuerpo}</svg>`;
+const capa = (cls, cuerpo, extra = '') => `<svg class="arte__capa ${cls}" viewBox="${VBs}" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"${extra}>${cuerpo}</svg>`;
 const traza = (d, cls = '') => `<path class="traza${cls ? ' ' + cls : ''}" pathLength="1" d="${d}"/>`;
 const SIZES_PORTAL = '(max-width: 759px) 26vw, 200px';
 const setPortal = (ext) => PORT.anchos.map((w) => `img/portada/portal-${w}.${ext} ${w}w`).join(', ');
 function portadaArte() {
-  return `<figure class="arte" style="--ar:${(VB[2] / VB[3]).toFixed(4)};--origen:${ORIGEN};--puerta-ancho:${pct(PUERTA_CAJA.width)}" data-arte>
+  // --puerta-alto y --origen-abajo (fracciones del alto del dibujo): en el móvil la caja se recorta por arriba (slice) y el
+  // portal y el origen del cruce se anclan desde abajo con ellas (css: «portada en el móvil»)
+  return `<figure class="arte" style="--ar:${(VB[2] / VB[3]).toFixed(4)};--origen:${ORIGEN};--puerta-ancho:${pct(PUERTA_CAJA.width)};--puerta-alto:${PUERTA_CAJA.height.toFixed(4)};--origen-abajo:${(1 - pY(ARR)).toFixed(4)}" data-arte>
         ${capa('arte__torre', traza(LOGO.torre, 'traza--torre'), ' data-capa="torre"')}
         ${capa('arte__banda', traza(LOGO.arcos.banda_ext) + traza(LOGO.arcos.banda_int), ' data-capa="banda"')}
         <div class="arte__capa arte__puerta" data-capa="puerta">
