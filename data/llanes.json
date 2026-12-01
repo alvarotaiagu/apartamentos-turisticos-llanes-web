@@ -1,0 +1,40 @@
+{
+ "_fuente": "ref/DATOS-LLANES.md (2026-12-01). Lo que no se sabe va a null o «por confirmar» y a PENDIENTES.md. Nada inventado.",
+ "nombre": "Apartamentos Turísticos Llanes",
+ "lema": "Donde el mundo se llama Llanes",
+ "lema2": "A un paso de todo",
+ "direccion": { "calle": "Calle Mayor, 6", "cp": "33500", "villa": "Llanes", "provincia": "Asturias" },
+ "registro": "AT-852-AS",
+ "categoria": "Apartamento Turístico, 2 llaves",
+ "plazas_ta": { "total": 36, "supletorias": 18, "fuente": "Turismo Asturias" },
+ "telefonos": {
+  "movil": { "tel": "+34684634420", "texto": "684 634 420", "whatsapp": "https://wa.me/34684634420" },
+  "fijo": { "tel": "+34985401678", "texto": "985 401 678" }
+ },
+ "correo": "apartamentosturisticosllanes@gmail.com",
+ "correo_otro": "info@apartamentosdellanes.com",
+ "correo_nota": "el de Gmail sale en su página de reservas y en Turismo Asturias; el otro, en el aviso legal. Cuál es el principal: por confirmar",
+ "facebook": null,
+ "titular": { "nombre": "Apartamentos Turísticos San Patricio, S.L.", "cif": "B52517802", "domicilio": "Calle Mayor 6, 33500 Llanes (Asturias)" },
+ "web_actual": "apartamentosdellanes.com",
+ "motor": "https://apartamentos-turisticos-llanes.amenitiz.io/es/booking/room",
+ "entrada": "16:00",
+ "salida": "12:00",
+ "supletoria_euros_dia": 15,
+ "parking": { "euros_dia": 15, "metros": 130, "reserva": true, "punto": { "lat": 43.420916, "lon": -4.754348 } },
+ "precios": { "comprobado": "2026-12-01", "noches": "del 8 al 10 de diciembre de 2026", "personas": 2, "directo": 80, "booking": 104, "otros_desde": 101, "fuente": "Google (ficha de hotel)", "ta": "desde 65 € hasta 180 € (Turismo Asturias, orientativo)" },
+ "resenas": { "google": { "nota": "4,8", "n": 160 }, "tripadvisor": { "nota": "4,9", "n": 14 } },
+ "premios": [
+  { "texto": "Booking.com, Guest Review Awards", "nota": "9,6", "anno": 2016 },
+  { "texto": "Booking.com, Traveller Review Awards", "nota": "9,6", "anno": 2020 },
+  { "texto": "Travelmyth, Top 10 alojamientos de Llanes", "nota": null, "anno": 2020 }
+ ],
+ "edificio": { "plantas": 3, "ascensor": true, "apartamentos": 9, "construidos": "agosto de 2013", "idiomas": "castellano e inglés" },
+ "tipos": [
+  { "id": "estudio", "nombre": "Estudio", "unidades": ["1A", "2A", "3A"], "dormitorios": 0, "camas": "cama de matrimonio y sofá cama", "lavadora": false, "frigorifico": "frigorífico sin congelador", "propio": "Una sola pieza para dos: el sofá cama delante y la cama de matrimonio tras una media pared, con la cocina en el mismo espacio.", "buhardilla": "3A" },
+  { "id": "superior", "nombre": "Estudio Superior", "unidades": ["1B", "2B", "3B"], "dormitorios": 0, "camas": "cama de matrimonio y sofá cama", "lavadora": true, "frigorifico": "nevera alta con congelador", "propio": "La misma idea, con más sitio: la pieza es más amplia y la cocina trae lavadora y nevera alta.", "buhardilla": "3B" },
+  { "id": "dormitorio", "nombre": "Apartamento de 1 dormitorio", "unidades": ["2C", "3C"], "dormitorios": 1, "camas": "cama de matrimonio en el dormitorio y sofá cama en el salón", "lavadora": true, "frigorifico": "nevera alta con congelador", "propio": "Dormitorio aparte, con su puerta, y un salón con sofá cama y la cocina.", "buhardilla": null },
+  { "id": "terraza", "nombre": "Apartamento de 1 dormitorio con terraza", "unidades": ["1C"], "dormitorios": 1, "camas": "cama de matrimonio en el dormitorio y sofá cama en el salón", "lavadora": true, "frigorifico": "nevera alta con congelador", "propio": "Como el de un dormitorio, y además un patio privado con sillones de ratán y sombrilla, al que se sale desde el salón.", "buhardilla": null }
+ ],
+ "tipos_nota": "Qué apartamento es de qué tipo está DEDUCIDO de las fotos (A = Estudio, B = Estudio Superior, C = 1 dormitorio, 1C = con terraza): por confirmar. Plazas por tipo: por confirmar (Turismo Asturias da 36 plazas con 18 supletorias para los nueve: dos y dos por apartamento)."
+}

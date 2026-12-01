@@ -1,0 +1,397 @@
+{
+ "fecha": "2026-12-01",
+ "casa": {
+  "lat": 43.420481,
+  "lon": -4.754594,
+  "fuente": "data/lugar-casa.json (Lugar 3D: el portal, Catastro 8091803UP5089S)"
+ },
+ "fuentes": "OpenStreetMap (© colaboradores de OpenStreetMap, ODbL): sitios y calles; OSRM: a pie (routing.openstreetmap.de/routed-foot) y en coche (router.project-osrm.org).",
+ "regla": "Hasta el nodo de OSM más cercano al portal; minutos redondeados hacia arriba.",
+ "aPie": [
+  {
+   "id": "parking",
+   "nombre": "El parking de los apartamentos",
+   "tipo": "parking",
+   "osm": null,
+   "nota": null,
+   "lat": 43.420916,
+   "lon": -4.754348,
+   "fuente": "el enlace de Google Maps de su web (página Reservas)",
+   "metros": 60,
+   "minutos": 1,
+   "linea_recta_m": 52,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.420916,-4.754348&travelmode=walking"
+  },
+  {
+   "id": "puerto",
+   "nombre": "El puerto",
+   "tipo": "puerto",
+   "osm": "way/28818849",
+   "nota": "el muelle (calle El Muelle), donde empieza la dársena",
+   "lat": 43.419843,
+   "lon": -4.754128,
+   "centro": {
+    "lat": 43.420313,
+    "lon": -4.753473
+   },
+   "osm_nombre": "El Muelle",
+   "metros": 94,
+   "minutos": 2,
+   "linea_recta_m": 80,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.419843,-4.754128&travelmode=walking"
+  },
+  {
+   "id": "torreon",
+   "nombre": "El Torreón",
+   "tipo": "monumento",
+   "osm": "way/113818781",
+   "nota": "Torreón de Llanes (siglo XIII), BIC",
+   "lat": 43.421233,
+   "lon": -4.755058,
+   "centro": {
+    "lat": 43.421284,
+    "lon": -4.755076
+   },
+   "osm_nombre": "Torreón de Llanes",
+   "metros": 155,
+   "minutos": 3,
+   "linea_recta_m": 92,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.421233,-4.755058&travelmode=walking"
+  },
+  {
+   "id": "basilica",
+   "nombre": "Basílica de Santa María del Conceyu",
+   "tipo": "monumento",
+   "osm": "way/35980342",
+   "nota": null,
+   "lat": 43.421234,
+   "lon": -4.754157,
+   "centro": {
+    "lat": 43.421318,
+    "lon": -4.753969
+   },
+   "osm_nombre": "Basílica de Llanes",
+   "metros": 128,
+   "minutos": 2,
+   "linea_recta_m": 91,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.421234,-4.754157&travelmode=walking"
+  },
+  {
+   "id": "sablon",
+   "nombre": "Playa del Sablón",
+   "tipo": "playa",
+   "osm": "way/42203106",
+   "nota": null,
+   "lat": 43.422428,
+   "lon": -4.753188,
+   "centro": {
+    "lat": 43.422721,
+    "lon": -4.752842
+   },
+   "osm_nombre": "Playa del Sablón",
+   "metros": 306,
+   "minutos": 5,
+   "linea_recta_m": 244,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.422428,-4.753188&travelmode=walking"
+  },
+  {
+   "id": "sanpedro",
+   "nombre": "Paseo de San Pedro",
+   "tipo": "paseo",
+   "osm": "way/44502008",
+   "nota": "el arranque del paseo, sobre el Sablón",
+   "lat": 43.423561,
+   "lon": -4.753122,
+   "centro": {
+    "lat": 43.424521,
+    "lon": -4.756239
+   },
+   "osm_nombre": "Paseo de San Pedro",
+   "metros": 517,
+   "minutos": 8,
+   "linea_recta_m": 363,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.423561,-4.753122&travelmode=walking"
+  },
+  {
+   "id": "cubos",
+   "nombre": "Los Cubos de la Memoria",
+   "tipo": "monumento",
+   "osm": "way/379451521",
+   "nota": "de Agustín Ibarrola, en el espigón del puerto",
+   "lat": 43.421532,
+   "lon": -4.748869,
+   "centro": {
+    "lat": 43.421474,
+    "lon": -4.747467
+   },
+   "osm_nombre": "Los Cubos de la Memoria",
+   "metros": 533,
+   "minutos": 8,
+   "linea_recta_m": 477,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.421532,-4.748869&travelmode=walking"
+  },
+  {
+   "id": "puertochico",
+   "nombre": "Playa de Puerto Chico",
+   "tipo": "playa",
+   "osm": "way/515851981",
+   "nota": null,
+   "lat": 43.419153,
+   "lon": -4.748318,
+   "centro": {
+    "lat": 43.418814,
+    "lon": -4.747534
+   },
+   "osm_nombre": "Puertu Chicu",
+   "metros": 815,
+   "minutos": 11,
+   "linea_recta_m": 528,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.419153,-4.748318&travelmode=walking"
+  },
+  {
+   "id": "toro",
+   "nombre": "Playa de Toró",
+   "tipo": "playa",
+   "osm": "way/42202282",
+   "nota": null,
+   "lat": 43.416694,
+   "lon": -4.744826,
+   "centro": {
+    "lat": 43.416681,
+    "lon": -4.743198
+   },
+   "osm_nombre": "Playa de Toró",
+   "metros": 1121,
+   "minutos": 15,
+   "linea_recta_m": 894,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.416694,-4.744826&travelmode=walking"
+  },
+  {
+   "id": "feve",
+   "nombre": "Estación de tren (FEVE)",
+   "tipo": "tren",
+   "osm": "node/12926284068",
+   "nota": null,
+   "lat": 43.420911,
+   "lon": -4.759121,
+   "centro": {
+    "lat": 43.420911,
+    "lon": -4.759121
+   },
+   "osm_nombre": "Llanes",
+   "metros": 495,
+   "minutos": 7,
+   "linea_recta_m": 369,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.420911,-4.759121&travelmode=walking"
+  },
+  {
+   "id": "bus",
+   "nombre": "Estación de autobuses",
+   "tipo": "bus",
+   "osm": "way/40800645",
+   "nota": null,
+   "lat": 43.417272,
+   "lon": -4.754598,
+   "centro": {
+    "lat": 43.417131,
+    "lon": -4.754617
+   },
+   "osm_nombre": "Estación de Autobuses",
+   "metros": 450,
+   "minutos": 7,
+   "linea_recta_m": 357,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.417272,-4.754598&travelmode=walking"
+  }
+ ],
+ "enCoche": [
+  {
+   "id": "pria",
+   "nombre": "Bufones de Pría",
+   "tipo": "costa",
+   "osm": "way/560577650",
+   "nota": "hasta su aparcamiento",
+   "lat": 43.453575,
+   "lon": -4.969147,
+   "centro": {
+    "lat": 43.453671,
+    "lon": -4.969635
+   },
+   "osm_nombre": "Bufones de Pría",
+   "km": 22.7,
+   "minutos": 22,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.453575,-4.969147&travelmode=driving"
+  },
+  {
+   "id": "sanantolin",
+   "nombre": "Playa de San Antolín",
+   "tipo": "playa",
+   "osm": "way/846913012",
+   "nota": "hasta su aparcamiento (al de la playa, way/81243650, OSRM llegaba por pistas)",
+   "lat": 43.442039,
+   "lon": -4.876117,
+   "centro": {
+    "lat": 43.442196,
+    "lon": -4.876603
+   },
+   "osm_nombre": "Playa de San Antolín de Bedón",
+   "km": 15.5,
+   "minutos": 16,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.442039,-4.876117&travelmode=driving"
+  },
+  {
+   "id": "gulpiyuri",
+   "nombre": "Playa de Gulpiyuri",
+   "tipo": "playa",
+   "osm": "way/520663412",
+   "nota": null,
+   "lat": 43.447466,
+   "lon": -4.885689,
+   "centro": {
+    "lat": 43.447546,
+    "lon": -4.885985
+   },
+   "osm_nombre": "Playa de Gulpiyuri",
+   "km": 14,
+   "minutos": 13,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.447466,-4.885689&travelmode=driving"
+  },
+  {
+   "id": "cuevas",
+   "nombre": "Playa de Cuevas del Mar",
+   "tipo": "playa",
+   "osm": "way/25924040",
+   "nota": null,
+   "lat": 43.457773,
+   "lon": -4.935085,
+   "centro": {
+    "lat": 43.457376,
+    "lon": -4.936544
+   },
+   "osm_nombre": "Playa de las Cuevas del Mar",
+   "km": 23.9,
+   "minutos": 23,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.457773,-4.935085&travelmode=driving"
+  },
+  {
+   "id": "ribadesella",
+   "nombre": "Ribadesella",
+   "tipo": "villa",
+   "osm": "node/29847633",
+   "nota": null,
+   "lat": 43.461796,
+   "lon": -5.058858,
+   "centro": {
+    "lat": 43.461796,
+    "lon": -5.058858
+   },
+   "osm_nombre": "Ribadesella / Ribeseya",
+   "km": 31.1,
+   "minutos": 26,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.461796,-5.058858&travelmode=driving"
+  },
+  {
+   "id": "cangas",
+   "nombre": "Cangas de Onís",
+   "tipo": "villa",
+   "osm": "way/5075581",
+   "nota": "el Puente Romano",
+   "lat": 43.350182,
+   "lon": -5.131515,
+   "centro": {
+    "lat": 43.350183,
+    "lon": -5.132146
+   },
+   "osm_nombre": "Puente Romano",
+   "km": 50,
+   "minutos": 42,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.350182,-5.131515&travelmode=driving"
+  },
+  {
+   "id": "covadonga",
+   "nombre": "Covadonga",
+   "tipo": "monte",
+   "osm": "way/94842350",
+   "nota": "la basílica",
+   "lat": 43.30891,
+   "lon": -5.053214,
+   "centro": {
+    "lat": 43.308839,
+    "lon": -5.053329
+   },
+   "osm_nombre": "Basílica de Covadonga",
+   "km": 60.4,
+   "minutos": 54,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.30891,-5.053214&travelmode=driving"
+  },
+  {
+   "id": "lagos",
+   "nombre": "Lagos de Covadonga",
+   "tipo": "monte",
+   "osm": "way/833564650",
+   "nota": "la parada de los Lagos; en temporada, el acceso en coche se restringe (consultar)",
+   "lat": 43.276292,
+   "lon": -4.985882,
+   "centro": {
+    "lat": 43.276144,
+    "lon": -4.986062
+   },
+   "osm_nombre": "Lagos de Covadonga / Llagos de Cuadonga",
+   "km": 71.9,
+   "minutos": 72,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.276292,-4.985882&travelmode=driving"
+  },
+  {
+   "id": "poncebos",
+   "nombre": "Poncebos (funicular de Bulnes)",
+   "tipo": "monte",
+   "osm": "node/58157942",
+   "nota": "la estación del funicular a Bulnes",
+   "lat": 43.257695,
+   "lon": -4.830316,
+   "centro": {
+    "lat": 43.257695,
+    "lon": -4.830316
+   },
+   "osm_nombre": "Poncebos",
+   "km": 43.6,
+   "minutos": 51,
+   "maps": "https://www.google.com/maps/dir/?api=1&origin=43.420481,-4.754594&destination=43.257695,-4.830316&travelmode=driving"
+  }
+ ],
+ "llegar": [
+  {
+   "id": "oviedo",
+   "nombre": "Oviedo",
+   "osm": "node/493395619",
+   "lat": 43.361863,
+   "lon": -5.848358,
+   "km": 108,
+   "minutos": 78
+  },
+  {
+   "id": "santander",
+   "nombre": "Santander",
+   "osm": null,
+   "lat": 43.4618932,
+   "lon": -3.8100255,
+   "km": 91,
+   "minutos": 64
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "el aeropuerto de Asturias",
+   "osm": "way/35951935",
+   "lat": 43.559735,
+   "lon": -6.015284,
+   "km": 127,
+   "minutos": 90
+  }
+ ],
+ "descarga": {
+  "lat": 43.4201513,
+  "lon": -4.7559178,
+  "fuente": "su web: «para descargar las maletas»",
+  "metros": 135,
+  "maps": "https://www.google.com/maps?q=43.4201513,-4.7559178"
+ }
+}

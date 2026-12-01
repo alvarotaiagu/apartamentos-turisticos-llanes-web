@@ -1,0 +1,29 @@
+<!-- cabecera: el logo ORIGINAL tal cual y pequeño (marca/logo-original.png); transparente sobre la portada azul, piedra
+     clara sobre lo claro y azul sobre #lugar y el pie -->
+<header class="cab" id="cab" data-tono="arriba">
+  <div class="cab__in env">
+    <a class="cab__marca" href="#inicio" aria-label="{{nombre}}, al principio"><img src="marca/logo-original.webp" width="{{logo_w}}" height="{{logo_h}}" alt=""><span class="cab__nombre">Apartamentos<br>Turísticos Llanes</span></a>
+    <nav class="cab__nav" aria-label="Secciones">
+      <a href="#casa">La casa</a>
+      <a href="#apartamentos">Apartamentos</a>
+      <a href="#equipamiento">Condiciones</a>
+      <a href="#cerca">Alrededor</a>
+      <a href="#lugar">Mar y Picos</a>
+      <a href="#llegar">Llegar</a>
+    </nav>
+    <a class="btn btn--marca cab__cta" href="#reservar">Ver fechas</a>
+    <button class="cab__menu" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil"><span class="cab__menu-raya" aria-hidden="true"></span><span class="vh">Menú</span></button>
+  </div>
+</header>
+<div class="menu-movil azul" id="menu-movil" aria-hidden="true">
+  <nav aria-label="Secciones (móvil)">
+    <a href="#casa">La casa</a>
+    <a href="#apartamentos">Apartamentos</a>
+    <a href="#equipamiento">Lo que tienen y condiciones</a>
+    <a href="#cerca">A un paso de todo</a>
+    <a href="#lugar">Entre el mar y los Picos</a>
+    <a href="#reservar">Reservar</a>
+    <a href="#llegar">Cómo llegar</a>
+  </nav>
+  <p class="menu-movil__tel"><a href="tel:{{tel_movil}}">{{tel_movil_texto}}</a> · <a href="{{whatsapp}}" target="_blank" rel="noopener">WhatsApp</a></p>
+</div>

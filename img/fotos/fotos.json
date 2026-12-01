@@ -1,0 +1,391 @@
+[
+ {
+  "nombre": "estudio-pieza",
+  "origen": "Apartamento2A02_.jpg",
+  "tipo": "estudio",
+  "estancia": "pieza",
+  "alt": "Estudio: el sofá cama morado delante y, tras una media pared, la cama de matrimonio con cabecero morado; suelo de madera y ventanal con cortinas",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.633
+ },
+ {
+  "nombre": "estudio-salon",
+  "origen": "Apartamento2A01_.jpg",
+  "tipo": "estudio",
+  "estancia": "pieza",
+  "alt": "Estudio: sofá cama morado con cojines blancos, el mueble de la televisión y la cocina blanca al fondo",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.688
+ },
+ {
+  "nombre": "estudio-cama",
+  "origen": "Apartamento2A03_.jpg",
+  "tipo": "estudio",
+  "estancia": "pieza",
+  "alt": "Estudio: la cama de matrimonio con cabecero morado, dos mesillas con lámpara y la ventana con cortinas",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.611
+ },
+ {
+  "nombre": "estudio-cocina",
+  "origen": "Apartamento2A05_.jpg",
+  "tipo": "estudio",
+  "estancia": "cocina",
+  "alt": "Estudio: cocina blanca con vitrocerámica, fregadero, microondas y lavavajillas",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.631
+ },
+ {
+  "nombre": "estudio-bano",
+  "origen": "Apartamento2A06_.jpg",
+  "tipo": "estudio",
+  "estancia": "bano",
+  "alt": "Estudio: baño gris con lavabo, espejo, secador de pared, radiador toallero e inodoro",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.568
+ },
+ {
+  "nombre": "estudio-buhardilla",
+  "origen": "Apartamento3A02_.jpg",
+  "tipo": "estudio",
+  "estancia": "pieza",
+  "alt": "Estudio del tercer piso: el sofá cama morado y la cama, con las ventanas bajas de la buhardilla",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.642
+ },
+ {
+  "nombre": "superior-pieza",
+  "origen": "Apartamento2B02_.jpg",
+  "tipo": "superior",
+  "estancia": "pieza",
+  "alt": "Estudio Superior: la cama de matrimonio tras una media pared de madera y el sofá cama verde claro al lado",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.654
+ },
+ {
+  "nombre": "superior-salon",
+  "origen": "Apartamento2B04_.jpg",
+  "tipo": "superior",
+  "estancia": "pieza",
+  "alt": "Estudio Superior: sofá cama verde claro, mesa y la cocina con nevera alta y lavadora al fondo",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.68
+ },
+ {
+  "nombre": "superior-cama",
+  "origen": "Apartamento2B01_.jpg",
+  "tipo": "superior",
+  "estancia": "pieza",
+  "alt": "Estudio Superior: la cama de matrimonio junto al ventanal, con la media pared de madera y la cocina detrás",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.622
+ },
+ {
+  "nombre": "superior-cocina",
+  "origen": "Apartamento3B02_.jpg",
+  "tipo": "superior",
+  "estancia": "cocina",
+  "alt": "Estudio Superior: cocina blanca con lavadora, lavavajillas, vitrocerámica, microondas y nevera alta con congelador",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.603
+ },
+ {
+  "nombre": "superior-bano",
+  "origen": "Apartamento1B05_.jpg",
+  "tipo": "superior",
+  "estancia": "bano",
+  "alt": "Estudio Superior: baño con ducha, lavabo, secador de pared e inodoro",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.584
+ },
+ {
+  "nombre": "superior-buhardilla",
+  "origen": "Apartamento3B03_.jpg",
+  "tipo": "superior",
+  "estancia": "pieza",
+  "alt": "Estudio Superior del tercer piso: la cama y el sofá verde bajo las ventanas de la buhardilla",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.672
+ },
+ {
+  "nombre": "dormitorio-salon",
+  "origen": "Apartamento2C02_.jpg",
+  "tipo": "dormitorio",
+  "estancia": "salon",
+  "alt": "Apartamento de un dormitorio: salón con mesa, mueble de la televisión y la cocina con nevera alta y lavadora",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.619
+ },
+ {
+  "nombre": "dormitorio-sofa",
+  "origen": "Apartamento2C01_.jpg",
+  "tipo": "dormitorio",
+  "estancia": "salon",
+  "alt": "Apartamento de un dormitorio: sofá cama verde, ventanales con visillos y mesa junto a la ventana",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.567
+ },
+ {
+  "nombre": "dormitorio-cama",
+  "origen": "Apartamento2C04_.jpg",
+  "tipo": "dormitorio",
+  "estancia": "dormitorio",
+  "alt": "Apartamento de un dormitorio: el dormitorio aparte, con cama de matrimonio, cabecero de madera oscura y ventanal con visillos",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.617
+ },
+ {
+  "nombre": "dormitorio-bano",
+  "origen": "Apartamento2C03_.jpg",
+  "tipo": "dormitorio",
+  "estancia": "bano",
+  "alt": "Apartamento de un dormitorio: baño con bañera, lavabo, secador de pared e inodoro",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.542
+ },
+ {
+  "nombre": "terraza-patio",
+  "origen": "Apartamento1C12_.jpg",
+  "tipo": "terraza",
+  "estancia": "terraza",
+  "alt": "La terraza privada: suelo de tarima, sillones de ratán con mesa, una sombrilla y la puerta acristalada del apartamento",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 1.096
+ },
+ {
+  "nombre": "terraza-patio-2",
+  "origen": "Apartamento1C11_.jpg",
+  "tipo": "terraza",
+  "estancia": "terraza",
+  "alt": "La terraza privada vista desde la esquina: sombrilla, sillones de ratán y las dos puertas acristaladas",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.763
+ },
+ {
+  "nombre": "terraza-salon",
+  "origen": "Apartamento1C08_.jpg",
+  "tipo": "terraza",
+  "estancia": "salon",
+  "alt": "Salón del apartamento con terraza: sofá cama, televisión y la puerta acristalada abierta a la terraza",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.632
+ },
+ {
+  "nombre": "terraza-cama",
+  "origen": "Apartamento1C07_.jpg",
+  "tipo": "terraza",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio del apartamento con terraza: cama de matrimonio, cabecero de madera oscura y televisión en la pared",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.62
+ },
+ {
+  "nombre": "terraza-cocina",
+  "origen": "Apartamento1C03_.jpg",
+  "tipo": "terraza",
+  "estancia": "salon",
+  "alt": "Apartamento con terraza: mueble de la televisión y cocina con nevera alta, lavavajillas y lavadora",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.626
+ },
+ {
+  "nombre": "terraza-bano",
+  "origen": "Apartamento1C05_.jpg",
+  "tipo": "terraza",
+  "estancia": "bano",
+  "alt": "Baño del apartamento con terraza: bañera con mampara, lavabo y secador de pared",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.578
+ },
+ {
+  "nombre": "entrada",
+  "origen": "ENTRADA02_.jpg",
+  "tipo": "casa",
+  "estancia": "portal",
+  "alt": "El portal por dentro: pasillo de mármol crema, fotos antiguas de Llanes enmarcadas en la pared, espejos en arco y una consola",
+  "ancho": 1920,
+  "alto": 1281,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.529
+ },
+ {
+  "nombre": "parking-1",
+  "origen": "parking01.jpg",
+  "tipo": "casa",
+  "estancia": "parking",
+  "alt": "La calle del parking, a 130 metros: la flecha señala la entrada",
+  "ancho": 1920,
+  "alto": 1080,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.699
+ },
+ {
+  "nombre": "parking-2",
+  "origen": "parking02.jpg",
+  "tipo": "casa",
+  "estancia": "parking",
+  "alt": "Llegando al parking: las flechas marcan el camino hasta la puerta del garaje",
+  "ancho": 1920,
+  "alto": 1080,
+  "anchos": [
+   720,
+   1280,
+   1920
+  ],
+  "nitidez": 0.704
+ },
+ {
+  "nombre": "fachada",
+  "origen": "fachada01.jpg",
+  "tipo": "casa",
+  "estancia": "fachada",
+  "alt": "La fachada de la Calle Mayor, 6: edificio salmón de tres plantas con balcón corrido de forja, mirador acristalado y el portal en arco de piedra abajo, en el centro",
+  "ancho": 809,
+  "alto": 1080,
+  "anchos": [
+   720,
+   809
+  ],
+  "nitidez": 0.817
+ }
+]

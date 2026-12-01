@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Propuesta de web para Apartamentos Turísticos Llanes (Calle Mayor, 6 · Llanes). No la han encargado: maqueta local,
+     sin publicar. Se edita este *.src.html; index.html lo genera construir.mjs. -->
+<title>Apartamentos Turísticos Llanes · Nueve apartamentos en el casco antiguo</title>
+<meta name="description" content="Apartamentos Turísticos Llanes: nueve apartamentos en la Calle Mayor, 6, en el casco antiguo de Llanes (Asturias), a dos minutos andando del puerto. Reserva directa en su motor.">
+<meta property="og:title" content="Apartamentos Turísticos Llanes · Donde el mundo se llama Llanes">
+<meta property="og:description" content="Nueve apartamentos en la Calle Mayor de Llanes, con ascensor y parking propio, entre el mar y los Picos de Europa.">
+<!--precarga-->
+<!--parte:partes/cabeza.html-->
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<!--parte:partes/iconos.html-->
+<!--parte:partes/cabecera.html-->
+
+<main id="contenido">
+
+  <!-- 1. PORTADA «Cruzar el arco»: sobre el azul de su logo, los arcos concéntricos y el torreón redibujados en vector, a
+       línea arena, que se dibujan de fuera hacia dentro al cargar; dentro del arco pequeño, su portal de piedra real. Al
+       bajar, la portada se fija un tramo corto y los arcos crecen y pasan por los lados hasta que se está dentro, en el
+       pasillo de mármol del portal (js/portada.js). Sin JS o con movimiento reducido: la composición quieta. -->
+  <section class="portada azul" id="inicio" aria-labelledby="t-portada" data-modulo="portada">
+    <div class="portada__fija">
+      <div class="portada__dentro" aria-hidden="true"><img class="portada__entrada" data-src="img/fotos/entrada-1920.jpg" data-srcset="img/fotos/entrada-720.webp 720w, img/fotos/entrada-1280.webp 1280w, img/fotos/entrada-1920.webp 1920w" sizes="(min-aspect-ratio: 1920/1281) 100vw, calc(100svh * 1920 / 1281)" width="1920" height="1281" alt=""></div>
+      <div class="portada__in env">
+        <div class="portada__texto">
+          <p class="portada__donde">Calle Mayor, 6 · Llanes</p>
+          <h1 class="portada__tit" id="t-portada">Donde el mundo se llama Llanes</h1>
+          <p class="portada__sub">Nueve apartamentos en el casco antiguo, a <span class="cifra">{{min_puerto}}</span> minutos andando del puerto y a <span class="cifra">{{min_sablon}}</span> de la playa del Sablón.</p>
+          <p class="portada__acc"><a class="btn btn--marca" href="#reservar">Ver fechas</a><a class="btn btn--linea" href="tel:{{tel_movil}}">${I:tel}Llamar</a><a class="btn btn--linea btn--ico" href="{{whatsapp}}" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp al {{tel_movil_texto}} (en otra pestaña)">${I:whatsapp}</a></p>
+        </div>
+<!--portada-arte-->
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. LA CASA: el edificio de la Calle Mayor, cifras grandes y los premios con su año -->
+  <section class="casa" id="casa" aria-labelledby="t-casa">
+    <div class="env casa__in">
+      <figure class="casa__fachada"><img data-foto="fachada" data-sizes="(max-width: 759px) 100vw, 420px" class="casa__img"></figure>
+      <div class="casa__texto">
+        <h2 class="sec-tit" id="t-casa">Calle Mayor, 6</h2>
+        <p class="casa__lede">Un edificio de tres plantas con ascensor en la calle que era la puerta de entrada al Llanes medieval: balcón corrido de forja, mirador acristalado y, abajo, el portal de piedra en arco. Dentro, nueve apartamentos hechos en 2013.</p>
+        <p>Hay recepción, con información turística y facturas, y se habla castellano e inglés. El puerto queda a {{m_puerto}} metros; la playa del Sablón, a {{m_sablon}}.</p>
+        <dl class="cifras">
+          <div><dt>Apartamentos</dt><dd class="cifra">9</dd></div>
+          <div><dt>Tipos</dt><dd class="cifra">4</dd></div>
+          <div><dt>En Google</dt><dd><span class="cifra">{{g_nota}}</span><small><span class="cifra">{{g_n}}</span> opiniones</small></dd></div>
+          <div><dt>Al puerto</dt><dd><span class="cifra">{{min_puerto}}</span><small>min andando</small></dd></div>
+        </dl>
+        <p class="casa__premios">Booking.com le dio un 9,6 en sus premios de 2016 y de 2020, y Travelmyth la puso entre los diez mejores alojamientos de Llanes en 2020. En Tripadvisor, <span class="cifra">{{ta_nota}}</span> con <span class="cifra">{{ta_n}}</span> opiniones.</p>
+      </div>
+      <figure class="casa__entrada"><img data-foto="entrada" data-sizes="(max-width: 759px) 100vw, 760px"><figcaption>El portal por dentro: mármol, espejos en arco y fotos antiguas de Llanes.</figcaption></figure>
+    </div>
+  </section>
+
+  <div class="doble env" aria-hidden="true"></div>
+
+  <!-- 3. LOS APARTAMENTOS: los cuatro tipos, cada uno con su carácter, su galería por estancias y «Ver fechas» -->
+  <section class="aptos" id="apartamentos" aria-labelledby="t-aptos">
+    <div class="env aptos__cab">
+      <h2 class="sec-tit" id="t-aptos">Cuatro maneras de quedarse</h2>
+      <p class="aptos__lede">Tres estudios, tres estudios superiores, dos apartamentos de un dormitorio y uno con terraza. Todos con cocina, baño, cama de matrimonio y sofá cama.</p>
+      <div class="elige" data-elige>
+        <p class="elige__p" id="elige-p">¿Cuál es el vuestro?</p>
+        <div class="elige__botones" role="group" aria-labelledby="elige-p">
+          <button type="button" data-elige="dos" aria-pressed="false">Somos dos</button>
+          <button type="button" data-elige="teletrabajo" aria-pressed="false">Dos, y uno teletrabaja</button>
+          <button type="button" data-elige="nino" aria-pressed="false">Con un niño</button>
+          <button type="button" data-elige="perro" aria-pressed="false">Con perro</button>
+        </div>
+        <p class="elige__resp" id="elige-resp" aria-live="polite">Elegid una y os decimos cuál encaja.</p>
+      </div>
+    </div>
+    <div class="env aptos__lista">
+<!--tipos-->
+    </div>
+    <!-- MANDO DE MAQUETA: la tabla de «Sobria» -->
+<!--vistazo-->
+    <!-- fin del MANDO DE MAQUETA -->
+    <p class="env aptos__nota">Qué apartamento es de cada tipo y cuántas personas caben en cada uno: <span class="pc">por confirmar con la casa</span>.</p>
+  </section>
+
+  <!-- 4. LO QUE TIENEN y las condiciones: ficha con iconos y detalle; las condiciones, aparte -->
+  <section class="equipo" id="equipamiento" aria-labelledby="t-equipo">
+    <div class="env">
+      <h2 class="sec-tit" id="t-equipo">Lo que tienen todos</h2>
+      <div class="ficha">
+        <section class="ficha__g" aria-labelledby="f-cocina">
+          <h3 id="f-cocina">La cocina</h3>
+          <ul>
+            <li>${I:cocina}<span><b>Vitrocerámica y extractor</b>vajilla, menaje y sartenes</span></li>
+            <li>${I:lavavajillas}<span><b>Lavavajillas y microondas</b>en todos</span></li>
+            <li>${I:lavadora}<span><b>Lavadora</b>salvo en el Estudio</span></li>
+            <li>${I:cafe}<span><b>Cafetera, tostadora y hervidor</b>también tetera y exprimidor</span></li>
+          </ul>
+        </section>
+        <section class="ficha__g" aria-labelledby="f-estar">
+          <h3 id="f-estar">Para dormir y estar</h3>
+          <ul>
+            <li>${I:cama}<span><b>Cama de matrimonio</b>con la ropa de cama</span></li>
+            <li>${I:sofa}<span><b>Sofá cama</b>en todos</span></li>
+            <li>${I:wifi}<span><b>Wifi de banda ancha</b>en todo el edificio</span></li>
+            <li>${I:tv}<span><b>Televisión LED HD</b>y escritorio</span></li>
+            <li>${I:calor}<span><b>Calefacción</b>y ventilador</span></li>
+            <li>${I:silencio}<span><b>Insonorizados</b>con suelo de madera</span></li>
+          </ul>
+        </section>
+        <section class="ficha__g" aria-labelledby="f-bano">
+          <h3 id="f-bano">El baño y la casa</h3>
+          <ul>
+            <li>${I:aseo}<span><b>Secador y artículos de aseo</b>y toallas</span></li>
+            <li>${I:plancha}<span><b>Plancha</b>y productos de limpieza</span></li>
+            <li>${I:caja}<span><b>Caja fuerte</b>cabe un portátil</span></li>
+            <li>${I:limpieza}<span><b>Limpieza diaria</b>por la mañana</span></li>
+          </ul>
+        </section>
+        <section class="ficha__g ficha__g--edificio" aria-labelledby="f-edificio">
+          <h3 id="f-edificio">El edificio</h3>
+          <ul>
+            <li>${I:ascensor}<span><b>Ascensor</b>a las tres plantas</span></li>
+            <li>${I:info}<span><b>Recepción</b>información turística y facturas</span></li>
+            <li>${I:idioma}<span><b>Castellano e inglés</b>se habla en recepción</span></li>
+          </ul>
+        </section>
+      </div>
+      <div class="condiciones" aria-labelledby="t-cond">
+        <h3 class="condiciones__tit" id="t-cond">Condiciones</h3>
+        <div class="horas">
+          <p><span>Entrada desde</span><b class="cifra">{{entrada}}</b></p>
+          <p><span>Salida hasta</span><b class="cifra">{{salida}}</b></p>
+        </div>
+        <ul class="normas">
+          <li class="normas__parking">${I:parking}<span><b>Parking privado a {{parking_m}} m</b>bajo reserva, <span class="cifra">{{parking_eur}}</span> € al día. <button type="button" class="enlace" data-visor="parking-1">Ver cómo se llega</button></span></li>
+          <li>${I:cama}<span><b>Cama supletoria</b><span class="cifra">{{supletoria_eur}}</span> € al día</span></li>
+          <li>${I:pata}<span><b>No se admiten mascotas</b></span></li>
+          <li>${I:humo}<span><b>No se fuma</b>en todo el edificio</span></li>
+        </ul>
+        <p class="condiciones__nota">Estancia mínima, cancelación y precios por temporada: <span class="pc">por confirmar con la casa</span>. En su motor de reservas salen las de cada fecha.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. A UN PASO DE TODO: los arcos del logo como anillos de distancia desde el portal (OSRM, a pie y en coche) -->
+  <section class="cerca" id="cerca" aria-labelledby="t-cerca">
+    <div class="env">
+      <h2 class="sec-tit" id="t-cerca">A un paso de todo</h2>
+      <p class="cerca__lede">Lo dicen ellos y es verdad: los arcos de su logo, puestos alrededor del portal, son minutos andando.</p>
+<!--cerca-->
+    </div>
+  </section>
+
+  <!-- 6. ENTRE EL MAR Y LOS PICOS: el hueco del 3D (agente Lugar 3D). El respaldo inicial es de la Web. -->
+  <section class="lugar" id="lugar" aria-labelledby="t-lugar">
+<!--lugar-texto-->
+    <div data-modulo="lugar">
+<!--lugar-respaldo-->
+    </div>
+  </section>
+
+  <!-- 7. RESERVAR: el buscador propio crea el iframe de su motor real (Amenitiz) SOLO al pedirlo -->
+  <section class="reservar" id="reservar" aria-labelledby="t-reservar">
+    <div class="env reservar__in">
+      <div class="reservar__cab">
+        <h2 class="sec-tit" id="t-reservar">Reservar directo</h2>
+        <p class="reservar__lede">Directo suele salir más barato. El {{p_fecha}}, para {{p_noches}} y dos personas, Google enseñaba <b class="cifra">{{p_directo}} €</b> en su web y <b class="cifra">{{p_booking}} €</b> en Booking.</p>
+        <p class="reservar__nota">Precios que cambian con las fechas: lo comprobado ese día, no un descuento fijo.</p>
+      </div>
+      <div class="reserva" data-modulo="reserva">
+        <form class="busca" id="busca" novalidate>
+          <fieldset class="busca__fechas">
+            <legend>Fechas</legend>
+            <p class="busca__elegidas"><span><small>Llegada</small><b data-fecha="entrada">Elige día</b></span><span><small>Salida</small><b data-fecha="salida">Elige día</b></span><span class="busca__noches" data-noches></span></p>
+            <div class="cal" id="cal"><p class="cal__sin">El calendario necesita JavaScript. Puedes abrir <a href="{{motor}}" target="_blank" rel="noopener">su motor en otra pestaña</a>.</p></div>
+            <p class="busca__resumen" data-resumen aria-live="polite">Elige el día de llegada.</p>
+          </fieldset>
+          <fieldset class="busca__gente">
+            <legend>Quiénes venís</legend>
+            <div class="paso" data-paso="adultos"><span class="paso__eti" id="eti-adultos">Adultos</span><button type="button" data-acc="menos" aria-label="Un adulto menos">${I:menos}</button><output class="cifra" data-valor aria-labelledby="eti-adultos">2</output><button type="button" data-acc="mas" aria-label="Un adulto más">${I:mas}</button></div>
+            <div class="paso" data-paso="ninos"><span class="paso__eti" id="eti-ninos">Niños</span><button type="button" data-acc="menos" aria-label="Un niño menos">${I:menos}</button><output class="cifra" data-valor aria-labelledby="eti-ninos">0</output><button type="button" data-acc="mas" aria-label="Un niño más">${I:mas}</button></div>
+            <label class="busca__tipo"><span>Apartamento</span><select name="tipo" id="busca-tipo"><option value="">Cualquiera</option><option value="estudio">Estudio</option><option value="superior">Estudio Superior</option><option value="dormitorio">1 dormitorio</option><option value="terraza">1 dormitorio con terraza</option></select></label>
+            <p class="busca__pista" data-pista></p>
+          </fieldset>
+          <p class="busca__acc"><button class="btn btn--marca" type="submit">Buscar en su motor</button><button class="btn btn--linea" type="button" id="motor-sin-fechas">Abrir su calendario sin fechas</button></p>
+          <p class="busca__aviso">${I:info}<span>Es el motor de reservas real de los apartamentos: las reservas que se hagan aquí son de verdad. Se carga solo al pulsar, porque lleva cookies de Amenitiz y de Google.</span></p>
+        </form>
+        <div class="motor" id="motor" data-url="">
+          <p class="motor__estado" id="motor-estado" aria-live="polite">Su motor aparecerá aquí con tu búsqueda.</p>
+          <div class="motor__vacio" id="motor-vacio">${I:calendario}<p>Elige fechas y pulsa «Buscar en su motor».</p></div>
+          <p class="motor__fuera" id="motor-fuera-p"><a class="btn btn--linea" id="motor-fuera" href="{{motor}}" target="_blank" rel="noopener">${I:fuera}Abrir en pestaña nueva</a></p>
+        </div>
+      </div>
+      <div class="alternativa">
+        <h3>¿Prefieres hablar con ellos?</h3>
+        <p>Llama, escribe por WhatsApp o manda un correo; si ya has elegido fechas, van escritas en el mensaje.</p>
+        <p class="alternativa__acc">
+          <a class="btn btn--linea" href="tel:{{tel_movil}}" data-contacto="tel">${I:tel}{{tel_movil_texto}}</a>
+          <a class="btn btn--linea" href="{{whatsapp}}" target="_blank" rel="noopener" data-contacto="whatsapp">${I:whatsapp}WhatsApp</a>
+          <a class="btn btn--linea" href="mailto:{{correo}}" data-contacto="correo">${I:correo}Correo</a>
+        </p>
+        <p class="alternativa__fijo">Fijo: <a href="tel:{{tel_fijo}}">{{tel_fijo_texto}}</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CÓMO LLEGAR, contacto y mapa -->
+  <section class="llegar" id="llegar" aria-labelledby="t-llegar">
+    <div class="env llegar__in">
+      <h2 class="sec-tit" id="t-llegar">Cómo llegar</h2>
+      <div class="llegar__cols">
+        <div class="llegar__b">
+          <h3>${I:coche}En coche</h3>
+<!--llegar-tiempos-->
+          <p>Para descargar las maletas, la casa indica <a href="{{descarga_maps}}" target="_blank" rel="noopener">este punto en Google Maps</a>, a {{descarga_m}} m andando del portal. Después, el coche al parking.</p>
+        </div>
+        <div class="llegar__b">
+          <h3>${I:parking}El parking</h3>
+          <p>Privado, a {{parking_m}} m del portal, bajo reserva: <span class="cifra">{{parking_eur}}</span> € al día. Si no queda sitio, se puede aparcar junto a la playa del Sablón.</p>
+          <p><button type="button" class="enlace" data-visor="parking-1">Ver cómo se llega al parking</button></p>
+        </div>
+        <div class="llegar__b">
+          <h3>${I:tren}En tren o en autobús</h3>
+          <p>La estación de FEVE queda a <span class="cifra">{{min_feve}}</span> minutos andando ({{m_feve}} m) y la de autobuses, a <span class="cifra">{{min_bus}}</span> ({{m_bus}} m).</p>
+        </div>
+        <div class="llegar__b llegar__contacto">
+          <h3>${I:pin}Calle Mayor, 6</h3>
+          <p>33500 Llanes (Asturias)<br><a href="tel:{{tel_movil}}">{{tel_movil_texto}}</a> · <a href="tel:{{tel_fijo}}">{{tel_fijo_texto}}</a><br><a href="mailto:{{correo}}">{{correo}}</a></p>
+        </div>
+      </div>
+      <div class="mapa" id="mapa" data-q="Apartamentos Turísticos Llanes, Calle Mayor 6, 33500 Llanes, Asturias">
+        <button class="btn btn--linea mapa__btn" type="button" id="mapa-btn">${I:mapa}Ver el mapa de Google</button>
+        <p class="mapa__nota">El mapa es de Google y pone sus cookies: solo se carga si lo pides.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!--parte:partes/pie.html-->
+
+<!--datos-fotos-->
+<script src="js/ahora.js" defer></script>
+<script src="js/portada.js" defer></script>
+<script src="js/cerca.js" defer></script>
+<script src="js/reserva.js" defer></script>
+<script src="js/lugar.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

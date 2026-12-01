@@ -1,0 +1,15 @@
+{
+ "origen": "ref/origen/fachada01.jpg",
+ "recorte": [
+  258,
+  660,
+  546,
+  1066
+ ],
+ "ancho": 288,
+ "alto": 406,
+ "proporcion": 0.7094,
+ "nitidez": 0.751,
+ "tope_css_px": 288,
+ "nota": "Arco de piedra del portal (x 322-470, alto en y ≈ 678 de la fachada) dentro del medio punto de la puerta del logo; placas AT y del logo a la derecha (x 462-500)."
+}

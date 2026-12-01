@@ -1,0 +1,746 @@
+{
+ "portal": {
+  "lat": 43.420481,
+  "lon": -4.754594,
+  "cota": 8,
+  "de": "data/lugar-casa.json"
+ },
+ "vista_aire": {
+  "norte": 2000,
+  "este": 0,
+  "alto": 700,
+  "lat": 43.438507,
+  "lon": -4.754594,
+  "nota": "último punto de la cámara del 3D: sobre el mar, al norte del portal, mirando al sur"
+ },
+ "visible_nota": "Sobre el relieve desnudo (MDT05 y MDT25 del IGN, curvatura con refracción k = 0,13). «aire»: desde vista_aire. «calle»: desde el portal a 1,6 m; en la calle las casas tapan casi todo, así que «calle: true» solo quiere decir que el relieve no lo tapa.",
+ "hitos": [
+  {
+   "nombre": "El puerto",
+   "tipo": "costa",
+   "lat": 43.420371,
+   "lon": -4.752286,
+   "cota": 6,
+   "km_linea_recta": 0.19,
+   "rumbo": 94,
+   "hacia": "este",
+   "visible": {
+    "aire": true,
+    "calle": true
+   },
+   "nota": "la dársena, entre los muelles de OSM",
+   "fuente": "OSM: centro de los 5 muelles (man_made=pier) de la dársena; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Paseo de San Pedro",
+   "tipo": "costa",
+   "lat": 43.424352,
+   "lon": -4.755838,
+   "cota": 27,
+   "km_linea_recta": 0.44,
+   "rumbo": 347,
+   "hacia": "nornoroeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nota": "el paseo sobre el acantilado, al oeste de la villa",
+   "fuente": "OSM way/44502008; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Los Cubos de la Memoria",
+   "tipo": "costa",
+   "lat": 43.421368,
+   "lon": -4.747785,
+   "cota": 4,
+   "km_linea_recta": 0.56,
+   "rumbo": 80,
+   "hacia": "este",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nota": "el rompeolas pintado por Agustín Ibarrola",
+   "fuente": "OSM way/379451521; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Faro de Llanes",
+   "tipo": "costa",
+   "lat": 43.420141,
+   "lon": -4.748098,
+   "cota": 12,
+   "km_linea_recta": 0.53,
+   "rumbo": 94,
+   "hacia": "este",
+   "visible": {
+    "aire": true,
+    "calle": true
+   },
+   "nota": "en la punta de San Antón",
+   "fuente": "OSM node/410699630; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Bufones de Pría",
+   "tipo": "costa",
+   "lat": 43.45871,
+   "lon": -4.979856,
+   "cota": 16,
+   "km_linea_recta": 18.7,
+   "rumbo": 283,
+   "hacia": "oestenoroeste",
+   "visible": {
+    "aire": false,
+    "calle": false
+   },
+   "tapado_desde_aire_a_km": 17.16,
+   "fuente": "OSM node/13041281010; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Playa del Sablón",
+   "tipo": "playa",
+   "lat": 43.422721,
+   "lon": -4.75263,
+   "cota": 1,
+   "km_linea_recta": 0.3,
+   "rumbo": 32,
+   "hacia": "nornordeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "fuente": "OSM way/42203106; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Playa de Puerto Chico",
+   "tipo": "playa",
+   "lat": 43.418901,
+   "lon": -4.747543,
+   "cota": 1,
+   "km_linea_recta": 0.6,
+   "rumbo": 107,
+   "hacia": "estesureste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nombre_osm": "Puertu Chicu",
+   "nota": "OSM: «Puertu Chicu»",
+   "fuente": "OSM way/515851981; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Playa de Toró",
+   "tipo": "playa",
+   "lat": 43.416854,
+   "lon": -4.743472,
+   "cota": 1,
+   "km_linea_recta": 0.98,
+   "rumbo": 114,
+   "hacia": "estesureste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "fuente": "OSM way/42202282; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Playa de Poo",
+   "tipo": "playa",
+   "lat": 43.428202,
+   "lon": -4.785011,
+   "cota": 1,
+   "km_linea_recta": 2.6,
+   "rumbo": 289,
+   "hacia": "oestenoroeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "fuente": "OSM way/303092437; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Playa de Palombina",
+   "tipo": "playa",
+   "lat": 43.432952,
+   "lon": -4.809407,
+   "cota": 0,
+   "km_linea_recta": 4.64,
+   "rumbo": 287,
+   "hacia": "oestenoroeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nota": "en Celorio",
+   "fuente": "OSM way/1536930660; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Playa de Borizo",
+   "tipo": "playa",
+   "lat": 43.436016,
+   "lon": -4.813068,
+   "cota": 3,
+   "km_linea_recta": 5.03,
+   "rumbo": 290,
+   "hacia": "oestenoroeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nombre_osm": "Playa de Borizu",
+   "nota": "OSM: «Playa de Borizu»",
+   "fuente": "OSM relation/2188032; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Playa de Torimbia",
+   "tipo": "playa",
+   "lat": 43.442744,
+   "lon": -4.851866,
+   "cota": 0,
+   "km_linea_recta": 8.24,
+   "rumbo": 288,
+   "hacia": "oestenoroeste",
+   "visible": {
+    "aire": false,
+    "calle": false
+   },
+   "tapado_desde_aire_a_km": 7.49,
+   "nombre_osm": "Torimbia",
+   "nota": "OSM: «Torimbia»",
+   "fuente": "OSM way/50157286; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Playa de San Antolín",
+   "tipo": "playa",
+   "lat": 43.442725,
+   "lon": -4.86954,
+   "cota": 0,
+   "km_linea_recta": 9.61,
+   "rumbo": 285,
+   "hacia": "oestenoroeste",
+   "visible": {
+    "aire": false,
+    "calle": false
+   },
+   "tapado_desde_aire_a_km": 8.67,
+   "nombre_osm": "Playa de San Antolín de Bedón",
+   "nota": "OSM: «Playa de San Antolín de Bedón»",
+   "fuente": "OSM way/81243650; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Playa de Gulpiyuri",
+   "tipo": "playa",
+   "lat": 43.44757,
+   "lon": -4.885975,
+   "cota": 1,
+   "km_linea_recta": 11.0,
+   "rumbo": 286,
+   "hacia": "oestenoroeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nota": "la playa de interior",
+   "fuente": "OSM way/520663412; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Playa de La Ballota",
+   "tipo": "playa",
+   "lat": 43.412577,
+   "lon": -4.713485,
+   "cota": 0,
+   "km_linea_recta": 3.43,
+   "rumbo": 105,
+   "hacia": "estesureste",
+   "visible": {
+    "aire": false,
+    "calle": false
+   },
+   "tapado_desde_aire_a_km": 4.18,
+   "fuente": "OSM way/351506578; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Playa de Andrín",
+   "tipo": "playa",
+   "lat": 43.410976,
+   "lon": -4.707866,
+   "cota": 0,
+   "km_linea_recta": 3.92,
+   "rumbo": 106,
+   "hacia": "estesureste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nombre_osm": "Playa de Andrin",
+   "nota": "OSM: «Playa de Andrin»",
+   "fuente": "OSM way/177004778; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Poo",
+   "tipo": "pueblo",
+   "lat": 43.424321,
+   "lon": -4.783159,
+   "cota": 21,
+   "km_linea_recta": 2.35,
+   "rumbo": 280,
+   "hacia": "oeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nombre_osm": "Po",
+   "nota": "OSM: «Po»",
+   "fuente": "OSM node/55634925; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Celorio",
+   "tipo": "pueblo",
+   "lat": 43.427945,
+   "lon": -4.809827,
+   "cota": 13,
+   "km_linea_recta": 4.54,
+   "rumbo": 281,
+   "hacia": "oeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nombre_osm": "Celoriu",
+   "nota": "OSM: «Celoriu»",
+   "fuente": "OSM node/2428300020; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Barro",
+   "tipo": "pueblo",
+   "lat": 43.433352,
+   "lon": -4.829484,
+   "cota": 11,
+   "km_linea_recta": 6.21,
+   "rumbo": 283,
+   "hacia": "oestenoroeste",
+   "visible": {
+    "aire": false,
+    "calle": false
+   },
+   "tapado_desde_aire_a_km": 5.99,
+   "nombre_osm": "Barru",
+   "nota": "OSM: «Barru»",
+   "fuente": "OSM node/35971734; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Niembro",
+   "tipo": "pueblo",
+   "lat": 43.437513,
+   "lon": -4.84335,
+   "cota": 42,
+   "km_linea_recta": 7.41,
+   "rumbo": 285,
+   "hacia": "oestenoroeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nombre_osm": "Niembru",
+   "nota": "OSM: «Niembru»",
+   "fuente": "OSM node/35970854; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Posada de Llanes",
+   "tipo": "pueblo",
+   "lat": 43.424135,
+   "lon": -4.863053,
+   "cota": 37,
+   "km_linea_recta": 8.77,
+   "rumbo": 273,
+   "hacia": "oeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "fuente": "OSM node/35971024; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Nueva",
+   "tipo": "pueblo",
+   "lat": 43.437591,
+   "lon": -4.9395,
+   "cota": 51,
+   "km_linea_recta": 15.1,
+   "rumbo": 277,
+   "hacia": "oeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "fuente": "OSM node/54944441; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Porrúa",
+   "tipo": "pueblo",
+   "lat": 43.411729,
+   "lon": -4.800892,
+   "cota": 52,
+   "km_linea_recta": 3.86,
+   "rumbo": 255,
+   "hacia": "oestesuroeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "fuente": "OSM node/410434589; cota MDT05 IGN"
+  },
+  {
+   "nombre": "La Pereda",
+   "tipo": "pueblo",
+   "lat": 43.399217,
+   "lon": -4.772443,
+   "cota": 46,
+   "km_linea_recta": 2.77,
+   "rumbo": 211,
+   "hacia": "sursuroeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "fuente": "OSM node/514417614; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Cue",
+   "tipo": "pueblo",
+   "lat": 43.412198,
+   "lon": -4.734494,
+   "cota": 31,
+   "km_linea_recta": 1.87,
+   "rumbo": 120,
+   "hacia": "estesureste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "fuente": "OSM node/479865689; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Andrín",
+   "tipo": "pueblo",
+   "lat": 43.406413,
+   "lon": -4.718011,
+   "cota": 57,
+   "km_linea_recta": 3.34,
+   "rumbo": 118,
+   "hacia": "estesureste",
+   "visible": {
+    "aire": false,
+    "calle": false
+   },
+   "tapado_desde_aire_a_km": 4.33,
+   "fuente": "OSM node/505062798; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Pico Castiellu",
+   "tipo": "cumbre",
+   "lat": 43.389665,
+   "lon": -4.754287,
+   "cota": 385,
+   "cota_mdt05": 377,
+   "cota_osm": 385,
+   "sierra": "delante del Cuera",
+   "km_linea_recta": 3.43,
+   "rumbo": 180,
+   "hacia": "sur",
+   "visible": {
+    "aire": true,
+    "calle": true
+   },
+   "nota": "el monte pequeño justo detrás de la villa",
+   "fuente": "OSM node/6858803586; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Pico Turbina",
+   "tipo": "cumbre",
+   "lat": 43.35424,
+   "lon": -4.770108,
+   "cota": 1318,
+   "cota_mdt05": 1318,
+   "cota_osm": 1317,
+   "sierra": "Sierra del Cuera",
+   "km_linea_recta": 7.47,
+   "rumbo": 190,
+   "hacia": "sur",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nombre_osm": "Torbina",
+   "nota": "lo más alto de la Sierra del Cuera; OSM: «Torbina»",
+   "fuente": "OSM node/3035413443; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Cabeza Ladesna",
+   "tipo": "cumbre",
+   "lat": 43.351125,
+   "lon": -4.755812,
+   "cota": 1234,
+   "cota_mdt05": 1232,
+   "cota_osm": 1234,
+   "sierra": "Sierra del Cuera",
+   "km_linea_recta": 7.71,
+   "rumbo": 181,
+   "hacia": "sur",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nota": "Sierra del Cuera",
+   "fuente": "OSM node/1260546052; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Pico Haba",
+   "tipo": "cumbre",
+   "lat": 43.35758,
+   "lon": -4.742048,
+   "cota": 1162,
+   "cota_mdt05": 1162,
+   "cota_osm": 1151,
+   "sierra": "Sierra del Cuera",
+   "km_linea_recta": 7.07,
+   "rumbo": 172,
+   "hacia": "sur",
+   "visible": {
+    "aire": true,
+    "calle": true
+   },
+   "nota": "Sierra del Cuera",
+   "fuente": "OSM node/1260550470; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Cabeza Piedrallacia",
+   "tipo": "cumbre",
+   "lat": 43.347495,
+   "lon": -4.779523,
+   "cota": 1237,
+   "cota_mdt05": 1236,
+   "cota_osm": 1237,
+   "sierra": "Sierra del Cuera",
+   "km_linea_recta": 8.36,
+   "rumbo": 194,
+   "hacia": "sursuroeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nota": "Sierra del Cuera",
+   "fuente": "OSM node/6386119426; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Cabeza Liño",
+   "tipo": "cumbre",
+   "lat": 43.354575,
+   "lon": -4.709017,
+   "cota": 1178,
+   "cota_mdt05": 1178,
+   "cota_osm": 1178,
+   "sierra": "Sierra del Cuera",
+   "km_linea_recta": 8.2,
+   "rumbo": 153,
+   "hacia": "sursureste",
+   "visible": {
+    "aire": true,
+    "calle": true
+   },
+   "nota": "Sierra del Cuera",
+   "fuente": "OSM node/3035466377; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Torre Cerredo",
+   "tipo": "cumbre",
+   "lat": 43.19776,
+   "lon": -4.852892,
+   "cota": 2649,
+   "cota_mdt05": 2647,
+   "cota_osm": 2649,
+   "sierra": "Picos de Europa",
+   "km_linea_recta": 26.0,
+   "rumbo": 198,
+   "hacia": "sursuroeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nota": "lo más alto de los Picos de Europa (y de la cordillera Cantábrica)",
+   "fuente": "OSM node/948414574; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Picu Urriellu (Naranjo de Bulnes)",
+   "tipo": "cumbre",
+   "lat": 43.200875,
+   "lon": -4.817812,
+   "cota": 2518,
+   "cota_mdt05": 2512,
+   "cota_osm": 2518,
+   "sierra": "Picos de Europa",
+   "km_linea_recta": 24.9,
+   "rumbo": 192,
+   "hacia": "sursuroeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nombre_osm": "Picu Urriellu",
+   "nota": "Macizo Central",
+   "fuente": "OSM node/129959999; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Peña Vieja",
+   "tipo": "cumbre",
+   "lat": 43.174085,
+   "lon": -4.809988,
+   "cota": 2614,
+   "cota_mdt05": 2614,
+   "cota_osm": 2614,
+   "sierra": "Picos de Europa",
+   "km_linea_recta": 27.8,
+   "rumbo": 189,
+   "hacia": "sur",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nota": "Macizo Central",
+   "fuente": "OSM node/129961981; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Torre de Llambrión",
+   "tipo": "cumbre",
+   "lat": 43.173315,
+   "lon": -4.857107,
+   "cota": 2647,
+   "cota_mdt05": 2643,
+   "cota_osm": 2647,
+   "sierra": "Picos de Europa",
+   "km_linea_recta": 28.7,
+   "rumbo": 197,
+   "hacia": "sursuroeste",
+   "visible": {
+    "aire": false,
+    "calle": false
+   },
+   "tapado_desde_aire_a_km": 28.35,
+   "nota": "Macizo Central",
+   "fuente": "OSM node/1250024849; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Pico Tesorero",
+   "tipo": "cumbre",
+   "lat": 43.18069,
+   "lon": -4.840863,
+   "cota": 2569,
+   "cota_mdt05": 2569,
+   "cota_osm": 2564,
+   "sierra": "Picos de Europa",
+   "km_linea_recta": 27.6,
+   "rumbo": 195,
+   "hacia": "sursuroeste",
+   "visible": {
+    "aire": false,
+    "calle": false
+   },
+   "tapado_desde_aire_a_km": 27.05,
+   "nota": "Macizo Central",
+   "fuente": "OSM node/31866258; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Pico de los Cabrones",
+   "tipo": "cumbre",
+   "lat": 43.20306,
+   "lon": -4.856388,
+   "cota": 2560,
+   "cota_mdt05": 2560,
+   "cota_osm": 2558,
+   "sierra": "Picos de Europa",
+   "km_linea_recta": 25.5,
+   "rumbo": 199,
+   "hacia": "sursuroeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nota": "Macizo Central",
+   "fuente": "OSM node/1260545622; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Peña Santa de Castilla",
+   "tipo": "cumbre",
+   "lat": 43.202235,
+   "lon": -4.962123,
+   "cota": 2596,
+   "cota_mdt05": 2573,
+   "cota_osm": 2596,
+   "sierra": "Picos de Europa",
+   "km_linea_recta": 29.5,
+   "rumbo": 215,
+   "hacia": "suroeste",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nombre_osm": "Peña Santa",
+   "nota": "Macizo Occidental; OSM: «Peña Santa»",
+   "fuente": "OSM node/1250040422; cota MDT05 IGN"
+  },
+  {
+   "nombre": "Morra de Lechugales",
+   "tipo": "cumbre",
+   "lat": 43.190676,
+   "lon": -4.733957,
+   "cota": 2444,
+   "cota_mdt05": 2422,
+   "cota_osm": 2444,
+   "sierra": "Picos de Europa",
+   "km_linea_recta": 25.6,
+   "rumbo": 176,
+   "hacia": "sur",
+   "visible": {
+    "aire": true,
+    "calle": false
+   },
+   "nota": "Macizo Oriental (Ándara)",
+   "fuente": "OSM node/26864015; cota MDT05 IGN"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "OpenStreetMap",
+   "uso": "nombres y posiciones de cumbres, playas, costa y pueblos",
+   "via": "Overpass API",
+   "fecha": "2026-12-01"
+  },
+  {
+   "nombre": "IGN, MDT05 y MDT25",
+   "uso": "cotas y visibilidad",
+   "via": "WCS servicios.idee.es/wcs-inspire/mdt",
+   "fecha": "2026-12-01"
+  },
+  {
+   "nombre": "Dirección General del Catastro",
+   "uso": "el portal (data/lugar-casa.json)",
+   "fecha": "2026-12-01"
+  }
+ ],
+ "licencias": [
+  {
+   "datos": "OpenStreetMap",
+   "licencia": "ODbL 1.0",
+   "atribucion": "© colaboradores de OpenStreetMap"
+  },
+  {
+   "datos": "MDT05, MDT25 y ortofoto PNOA",
+   "licencia": "CC BY 4.0",
+   "atribucion": "© Instituto Geográfico Nacional (IGN)"
+  },
+  {
+   "datos": "Catastro",
+   "licencia": "uso libre citando la fuente",
+   "atribucion": "© Dirección General del Catastro"
+  }
+ ]
+}

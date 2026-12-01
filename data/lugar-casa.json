@@ -1,0 +1,289 @@
+{
+ "lat": 43.420481,
+ "lon": -4.754594,
+ "cota": 8,
+ "catastro": "8091803UP5089S",
+ "fuente": "Dirección General del Catastro: dirección INSPIRE (wfsAD, punto «Entrance» de CL MAYOR 6), parcela (wfsCP), edificio (wfsBU) y Consulta_DNPLOC / Consulta_RCCOOR, 2026-12-01; ortofoto PNOA (© IGN, CC BY 4.0); cota del MDT05 del IGN (CC BY 4.0). Comprobación en LUGAR.md, «La casa».",
+ "rumbo_fachada": 342,
+ "nombre": "Apartamentos Turísticos Llanes",
+ "direccion": "Calle Mayor, 6 · 33500 Llanes (Asturias)",
+ "que_es": "el portal (la puerta en arco de piedra de la foto de fachada), no el centro de la parcela",
+ "parcela": {
+  "rc": "8091803UP5089S",
+  "m2": 204,
+  "anillo": [
+   [
+    7.6,
+    -1.66
+   ],
+   [
+    7.92,
+    -0.55
+   ],
+   [
+    8.49,
+    1.22
+   ],
+   [
+    11.16,
+    11.54
+   ],
+   [
+    11.8,
+    14.76
+   ],
+   [
+    12.37,
+    17.97
+   ],
+   [
+    8.33,
+    18.86
+   ],
+   [
+    3.64,
+    20.08
+   ],
+   [
+    2.59,
+    17.09
+   ],
+   [
+    -1.21,
+    6.66
+   ],
+   [
+    -2.51,
+    2.88
+   ],
+   [
+    -2.91,
+    1.66
+   ]
+  ],
+  "centro": [
+   43.420399,
+   -4.75453
+  ]
+ },
+ "inmuebles": [
+  {
+   "rc": "8091803UP5089S0001QQ",
+   "planta": "AL",
+   "puerta": "0A",
+   "uso": "Almacen-Estacionamiento.Uso Residencial",
+   "m2": 18,
+   "ano": 1890
+  },
+  {
+   "rc": "8091803UP5089S0002WW",
+   "planta": "00",
+   "puerta": "0D",
+   "uso": "Comercial",
+   "m2": 76,
+   "ano": 1890
+  },
+  {
+   "rc": "8091803UP5089S0003EE",
+   "planta": "00",
+   "puerta": "0B",
+   "uso": "Comercial",
+   "m2": 97,
+   "ano": 1890
+  },
+  {
+   "rc": "8091803UP5089S0004RR",
+   "planta": "00",
+   "puerta": "0C",
+   "uso": "Comercial",
+   "m2": 24,
+   "ano": 1890
+  },
+  {
+   "rc": "8091803UP5089S0005TT",
+   "planta": "01",
+   "puerta": "01",
+   "uso": "Residencial",
+   "m2": 177,
+   "ano": 2013
+  },
+  {
+   "rc": "8091803UP5089S0006YY",
+   "planta": "02",
+   "puerta": "01",
+   "uso": "Residencial",
+   "m2": 179,
+   "ano": 2013
+  },
+  {
+   "rc": "8091803UP5089S0007UU",
+   "planta": "03",
+   "puerta": "01",
+   "uso": "Residencial",
+   "m2": 164,
+   "ano": 2013
+  },
+  {
+   "rc": "8091803UP5089S0008II",
+   "planta": "00",
+   "puerta": "01",
+   "uso": "Residencial",
+   "m2": 29,
+   "ano": 2013
+  }
+ ],
+ "catastroNota": "Ocho inmuebles: en planta baja tres locales y una vivienda pequeña; las plantas 1.ª, 2.ª y 3.ª son un inmueble cada una («vivienda», 2013), que cuadra con «nueve apartamentos de 2013 en tres plantas».",
+ "fachada": {
+  "rumbo": 342,
+  "hacia": "nornoroeste",
+  "ancho": 11.0,
+  "nota": "Da a la Calle Mayor, que pasa por delante, por el norte (los números impares, al otro lado). El portal está algo al oeste del centro de la fachada, como en la foto."
+ },
+ "calle": {
+  "nombre": "Calle Mayor",
+  "ancho_aprox": 3.2,
+  "cota": 8.7,
+  "nota": "ancho delante del portal: hasta la pared de enfrente (edificios del Catastro). OSM no tiene este tramo como vía."
+ },
+ "gps": {
+  "web": {
+   "lat": 43.420479,
+   "lon": -4.754548,
+   "aMetros": 3.7,
+   "parcela": "8091803UP5089S",
+   "nota": "cae dentro de la parcela, a unos metros del portal hacia el interior"
+  },
+  "turismoAsturias": {
+   "lat": 43.42047,
+   "lon": -4.754626,
+   "aMetros": 2.9,
+   "parcela": null,
+   "nota": "no cae en ninguna parcela: en la calle, junto a la esquina noroeste"
+  }
+ },
+ "foto": {
+  "archivo": "fachada01.jpg",
+  "desde": "la Calle Mayor, mirando al sur-sureste",
+  "rumbo": 162
+ },
+ "edificio": [
+  {
+   "id": "8091803UP5089S_part1",
+   "pisos": 4,
+   "bajo": 0,
+   "anillo": [
+    [
+     2.18,
+     16.09
+    ],
+    [
+     -1.21,
+     6.66
+    ],
+    [
+     -2.51,
+     2.88
+    ],
+    [
+     -2.91,
+     1.66
+    ],
+    [
+     -1.94,
+     1.33
+    ],
+    [
+     -0.08,
+     0.78
+    ],
+    [
+     4.77,
+     -0.78
+    ],
+    [
+     6.71,
+     -1.33
+    ],
+    [
+     7.6,
+     -1.66
+    ],
+    [
+     7.92,
+     -0.55
+    ],
+    [
+     8.49,
+     1.22
+    ],
+    [
+     11.16,
+     11.54
+    ],
+    [
+     11.64,
+     13.76
+    ]
+   ]
+  },
+  {
+   "id": "8091803UP5089S_part2",
+   "pisos": 4,
+   "bajo": 0,
+   "anillo": [
+    [
+     2.67,
+     17.42
+    ],
+    [
+     2.59,
+     17.09
+    ],
+    [
+     2.18,
+     16.09
+    ],
+    [
+     11.64,
+     13.76
+    ],
+    [
+     11.8,
+     14.76
+    ],
+    [
+     11.89,
+     15.09
+    ]
+   ]
+  },
+  {
+   "id": "8091803UP5089S_part3",
+   "pisos": 2,
+   "bajo": 0,
+   "anillo": [
+    [
+     11.89,
+     15.09
+    ],
+    [
+     12.37,
+     17.97
+    ],
+    [
+     8.33,
+     18.86
+    ],
+    [
+     3.64,
+     20.08
+    ],
+    [
+     2.67,
+     17.42
+    ]
+   ]
+  }
+ ],
+ "coordenadas": "anillos en metros desde el portal (lat, lon): x al este, z al sur"
+}
